@@ -17,3 +17,5 @@ For more details please visit [All-in-one installation](https://github.com/Kylin
 Applications does not necessarily mean Kylin Web, it can also be any test cases or java applications running at your local IDE(query engine and cube build engine can be launched programmatically in your code). In this case, it is no longer reasonable to assume that all the Kylin components reside in the same machine as your Hadoop CLI.  Fortunately, Kylin still works under such condition with proper settings on your CLI machine.
 
 ![install-seperately](https://github.com/KylinOLAP/Kylin/blob/gh-pages/docs/installation/Picture2.png)
+
+For more details please visit [Separate Installation](https://github.com/KylinOLAP/Kylin/wiki/Separate-Installation)
