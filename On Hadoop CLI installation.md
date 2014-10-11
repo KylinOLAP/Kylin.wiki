@@ -60,9 +60,17 @@ Go into the folder and run deploy script:
 This script will help to:
 
 1. Check your environment
-2. Build Kylin with Maven
+2. Build Kylin artifacts with Maven
 3. Generate some sample tables
 3. Create empty cubes for these tables
-4. Lauch a one-stop website to build & query cubes
+4. Lauch a one-stop website to build cubes & query tables
 
 After successfully running the script, please navigate to <http://yoursandboxip:8081> to build your cube and query it. The username/password is ADMIN/KADMIN
+
+### Build Cube in Cubes Tab
+
+![build cube](https://github.com/KylinOLAP/Kylin/blob/gh-pages/docs/installation/cube.png)
+### Check Building Progress in Job Tab
+![https://github.com/KylinOLAP/Kylin/blob/gh-pages/docs/installation/job.png](check job status)
+### Query Tables in Query Tab
+![https://github.com/KylinOLAP/Kylin/blob/gh-pages/docs/installation/query.png](query tables)
