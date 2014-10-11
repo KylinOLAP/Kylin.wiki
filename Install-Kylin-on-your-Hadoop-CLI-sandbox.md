@@ -1,0 +1,65 @@
+Running Kylin requires you having access to a hadoop CLI, where you have full permissions to hdfs, hive, hbase and map-reduce. Kylin provides an all-in-one script to setup your hadoop CLI. After running the script, you will be able to build sample cube and query sample cube via a unified web interface.
+
+## Environment
+
+To make things easier we strongly recommend you starting with running Kylin on a hadoop sandbox, like <http://hortonworks.com/products/hortonworks-sandbox/>. In the following tutorial we'll go with **Hortonworks Sandbox 2.1**.
+
+### Start Hadoop
+
+In Hortonworks sandbox, ambari helps to launch hadoop:
+
+	ambari-agent start
+	ambari-server start
+	
+With both command successfully run you can go to ambari home page at <http://yoursandboxip:8080> to check everything's status. By default ambari disables Hbase, you'll need manually start the `Hbase` service.
+
+### Install tomcat
+
+The latest tomcat can be found at <http://tomcat.apache.org/download-70.cgi>, we need the variable `CATALINA_HOME` exported.
+
+	cd ~
+	wget http://apache.cs.uu.nl/dist/tomcat/tomcat-7/v7.0.56/bin/apache-tomcat-7.0.56.tar.gz
+	tar -xzvf apache-tomcat-7.0.56.tar.gz
+	export CATALINA_HOME=/root/apache-tomcat-7.0.56
+
+
+
+### Install maven:
+
+The latest maven can be found at <http://maven.apache.org/download.cgi>, we create a symbolic so that `mvn` can be run anywhere.
+
+	cd ~
+	wget http://apache.proserve.nl/maven/maven-3/3.2.3/binaries/apache-maven-3.2.3-bin.tar.gz
+	tar -xzvf apache-maven-3.2.3-bin.tar.gz 
+	ln -s /root/apache-maven-3.2.3/bin/mvn /usr/bin/mvn
+
+
+### Install npm
+
+Npm comes with latest versions of nodejs, just donwload nodejs from <http://nodejs.org/download/>, `npm` is located at the `/bin` folder of `nodejs`, we append the folder to `PATH` so that `npm` can be run anywhere.
+
+	cd ~
+	wget http://nodejs.org/dist/v0.10.32/node-v0.10.32-linux-x64.tar.gz
+	tar -xzvf node-v0.10.32-linux-x64.tar.gz
+	export PATH=/root/node-v0.10.32-linux-x64/bin:$PATH
+	
+	
+## Build & Query a cube
+
+First clone the Kylin project to your local:
+
+	git clone https://github.com/KylinOLAP/Kylin.git
+	
+Go into the folder and run deploy script:
+	
+	cd Kylin/
+	./deploy.sh
+	
+This script will help to:
+
+1. Check your environment
+2. Build Kylin with Maven
+3. Prepare sample cube related data
+4. Lauch a one-stop website to build & query cubes
+
+After successfully running the script, please navigate to <http://yoursandboxip:8081> to build your cube and query it. The username/password is ADMIN/KADMIN
