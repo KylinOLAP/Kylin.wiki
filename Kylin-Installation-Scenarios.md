@@ -10,12 +10,12 @@ If you are free to install Kylin on your hadoop CLI machine or Hadoop sandbox, t
 
 For normal users, the application in the above picture means `Kylin Web`, which contains a web interface for cube building, querying and all sorts of management. Kylin Web launches a query engine for querying and a cube build engine for building cubes. These two engines interact with the components in Hadoop CLI, like hive and hbase.
 
-For more details please visit [On-CLI installation](https://github.com/KylinOLAP/Kylin/wiki/All-in-one-installation).
+For more details please visit [On-CLI installation](https://github.com/KylinOLAP/Kylin/wiki/On-CLI-installation).
 
 # Off-CLI Installation
 
 Applications does not necessarily mean Kylin Web, it can also be any test cases or java applications running at your local IDE(query engine and cube build engine can be launched programmatically in your code). In this case, it is no longer reasonable to assume that all the Kylin components reside in the same machine as your Hadoop CLI.  Fortunately, Kylin still works under such condition with proper settings on your CLI machine.
 
-![install-seperately](https://github.com/KylinOLAP/Kylin/blob/gh-pages/docs/installation/Picture2.png)
+![Off-CLI Installation](https://github.com/KylinOLAP/Kylin/blob/gh-pages/docs/installation/Picture2.png)
 
-For more details please visit [Separate Installation](https://github.com/KylinOLAP/Kylin/wiki/Separate-Installation)
+For more details please visit [Separate Installation](https://github.com/KylinOLAP/Kylin/wiki/Off-CLI-Installation)
