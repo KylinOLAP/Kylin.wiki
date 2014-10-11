@@ -18,4 +18,4 @@ Applications does not necessarily mean Kylin Web, it can also be any test cases 
 
 ![Off-CLI Installation](https://github.com/KylinOLAP/Kylin/blob/gh-pages/docs/installation/Picture2.png)
 
-For more details please visit [Separate Installation](https://github.com/KylinOLAP/Kylin/wiki/Off-CLI-Installation)
+For more details please visit [Off-CLI installation](https://github.com/KylinOLAP/Kylin/wiki/Off-CLI-Installation)
