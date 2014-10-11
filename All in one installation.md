@@ -1,4 +1,4 @@
-Running Kylin requires you having access to a hadoop CLI, where you have full permissions to hdfs, hive, hbase and map-reduce. Kylin provides an all-in-one script to setup your hadoop CLI. After running the script, you will be able to build sample cube and query sample cube via a unified web interface.
+Running Kylin requires you having access to a hadoop CLI, where you have full permissions to hdfs, hive, hbase and map-reduce. Kylin provides an all-in-one script to setup your hadoop CLI. After running the script, you will be able to build cubes and query cubes via `Kylin Web`. This script will also prepare two empty cubes(with data prepared) so that you can begin with Kylin easily.
 
 ## Environment
 
@@ -44,7 +44,7 @@ Npm comes with latest versions of nodejs, just donwload nodejs from <http://node
 	export PATH=/root/node-v0.10.32-linux-x64/bin:$PATH
 	
 	
-## Build & Query a cube
+## The all-in-one script
 
 First clone the Kylin project to your local:
 
