@@ -1,8 +1,10 @@
-Running Kylin requires you having access to a hadoop CLI, where you have full permissions to hdfs, hive, hbase and map-reduce. Kylin provides an all-in-one script to setup your hadoop CLI. After running the script, you will be able to build cubes and query cubes via `Kylin Web`. This script will also prepare two empty cubes(with data prepared) so that you can begin with Kylin easily.
+On-Hadoop-CLI installation is for demo use, or for those who want to host their own web site to provide Kylin service. The scenario is depicted at https://github.com/KylinOLAP/Kylin#on-hadoop-cli-installation.
+
+Except for some prerequisite software installations, the core of Kylin installation is accomplished by running a single script. After running the script, you will be able to build sample cube and query the tables behind the cubes via a unified web interface.
 
 ## Environment
 
-To make things easier we strongly recommend you starting with running Kylin on a hadoop sandbox, like <http://hortonworks.com/products/hortonworks-sandbox/>. In the following tutorial we'll go with **Hortonworks Sandbox 2.1**.
+Running On-Hadoop-CLI installation requires you having access to a hadoop CLI, where you have full permissions to hdfs, hive, hbase and map-reduce. To make things easier we strongly recommend you starting with running Kylin on a hadoop sandbox, like <http://hortonworks.com/products/hortonworks-sandbox/>. In the following tutorial we'll go with **Hortonworks Sandbox 2.1**.
 
 ### Start Hadoop
 
@@ -44,7 +46,7 @@ Npm comes with latest versions of nodejs, just donwload nodejs from <http://node
 	export PATH=/root/node-v0.10.32-linux-x64/bin:$PATH
 	
 	
-## The all-in-one script
+## Build cubes & Query tables
 
 First clone the Kylin project to your local:
 
@@ -59,7 +61,8 @@ This script will help to:
 
 1. Check your environment
 2. Build Kylin with Maven
-3. Prepare sample cube related data
+3. Generate some sample tables
+3. Create empty cubes for these tables
 4. Lauch a one-stop website to build & query cubes
 
 After successfully running the script, please navigate to <http://yoursandboxip:8081> to build your cube and query it. The username/password is ADMIN/KADMIN
