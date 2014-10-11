@@ -71,6 +71,6 @@ After successfully running the script, please navigate to <http://yoursandboxip:
 
 ![build cube](https://github.com/KylinOLAP/Kylin/blob/gh-pages/docs/installation/cube.png)
 ### Check Building Progress in Job Tab
-![https://github.com/KylinOLAP/Kylin/blob/gh-pages/docs/installation/job.png](check job status)
+![check job status](https://github.com/KylinOLAP/Kylin/blob/gh-pages/docs/installation/job.png)
 ### Query Tables in Query Tab
-![https://github.com/KylinOLAP/Kylin/blob/gh-pages/docs/installation/query.png](query tables)
+![query tables](https://github.com/KylinOLAP/Kylin/blob/gh-pages/docs/installation/query.png)
