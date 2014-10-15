@@ -56,7 +56,8 @@ Go into the folder and run deploy script:
 	
 	cd Kylin/
 	./deploy.sh
-	
+
+If you meet any problems, please check [FAQ](https://github.com/KylinOLAP/Kylin/wiki/Frequent-Asked-Questions-on-Installation) first.
 This script will help to:
 
 1. Check your environment
