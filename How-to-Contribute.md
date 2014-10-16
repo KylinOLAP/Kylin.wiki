@@ -21,11 +21,14 @@
 
 #### Wish List
 Some potential work items
-* Test Kylin remote JDBC with java report tools
-* Benchmark on standard dataset
-* Implement ODBC async mode, fetching from Kylin and feeding to client in parallel
-* [Calcite] Cache generated class, reduce delay into ms level and avoid full GC triggered by perm generation
-* [Calcite] Derive meaningful cost in OLAP relational operator
-* [Calcite] Implement multi-column distinct count
+* Query Engine
+  * [Calcite] Cache generated class, reduce delay into ms level and avoid full GC triggered by perm generation
+  * [Calcite] Derive meaningful cost in OLAP relational operator
+  * [Calcite] Implement multi-column distinct count
+* ODBC/JDBC
+  * Test Kylin remote JDBC with java report tools
+  * Implement ODBC async mode, fetching from Kylin and feeding to client in parallel
+* Benchmark
+  * Benchmark on standard dataset
 
 
