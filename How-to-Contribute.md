@@ -22,9 +22,14 @@
 #### Wish List
 Some potential work items
 * Query Engine
-  * [Calcite] Cache generated class, reduce delay into ms level and avoid full GC triggered by perm generation
-  * [Calcite] Derive meaningful cost in OLAP relational operator
-  * [Calcite] Implement multi-column distinct count
+  * Cache generated class, reduce delay into ms level and avoid full GC triggered by perm generation
+  * Derive meaningful cost in OLAP relational operator
+  * Implement multi-column distinct count
+* Job Engine
+  * [Easy] Set replica to 2 for cube files in HDFS, save storage
+  * [Easy] Shell command to support kill operation
+  * Drop quartz dependency, assess the cost/benefit first
+  * Cardinality run as one step job, allows progress tracking
 * ODBC/JDBC
   * Test Kylin remote JDBC with java report tools
   * Implement ODBC async mode, fetching from Kylin and feeding to client in parallel
