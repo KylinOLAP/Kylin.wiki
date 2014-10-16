@@ -17,3 +17,15 @@
 * Committer will review in terms of correctness, performance, design, coding style, test coverage
 * Discuss and revise if necessary
 * Finally committer merge code into main branch
+
+
+#### Wish List
+Some potential work items
+* Test Kylin remote JDBC with java report tools
+* Benchmark on standard dataset
+* Implement ODBC async mode, fetching from Kylin and feeding to client in parallel
+* [Calcite] Cache generated class, reduce delay into ms level and avoid full GC triggered by perm generation
+* [Calcite] Derive meaningful cost in OLAP relational operator
+* [Calcite] Implement multi-column distinct count
+
+
