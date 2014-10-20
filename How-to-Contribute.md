@@ -1,7 +1,7 @@
 #### Setup Dev Env
 * Join [google group](https://groups.google.com/forum/#!forum/kylin-olap) for general discussion
 * Fork on [GitHub](https://github.com/KylinOLAP)
-* (TODO)
+* ...
 
 
 #### Making Changes
