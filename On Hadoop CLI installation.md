@@ -66,7 +66,7 @@ This script will help to:
 3. Create empty cubes for these tables
 4. Lauch a one-stop website to build cubes & query tables
 
-After successfully running the script, please navigate to <http://yoursandboxip:8081> to build your cube and query it. The username/password is ADMIN/KADMIN
+After successfully running the script, please navigate to <http://your_sandbox_ip:9080> to build your cube and query it. The username/password is ADMIN/KADMIN
 
 ### Build Cube in Cubes Tab
 
