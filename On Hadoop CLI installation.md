@@ -4,16 +4,20 @@ Except for some prerequisite software installations, the core of Kylin installat
 
 ## Environment
 
-Running On-Hadoop-CLI installation requires you having access to a hadoop CLI, where you have full permissions to hdfs, hive, hbase and map-reduce. To make things easier we strongly recommend you starting with running Kylin on a hadoop sandbox, like <http://hortonworks.com/products/hortonworks-sandbox/>. In the following tutorial we'll go with **Hortonworks Sandbox 2.1**.
+Running On-Hadoop-CLI installation requires you having access to a hadoop CLI, where you have full permissions to hdfs, hive, hbase and map-reduce. To make things easier we strongly recommend you starting with running Kylin on a hadoop sandbox, like <http://hortonworks.com/products/hortonworks-sandbox/>. In the following tutorial we'll go with **Hortonworks Sandbox 2.1** and **Cloudera QuickStart VM 5.1**.
+
+To avoid permission issue, we suggest you using root account. The password for **Hortonworks Sandbox 2.1** is `hadoop` , for **Cloudera QuickStart VM 5.1** is `cloudera`.
 
 ### Start Hadoop
 
-In Hortonworks sandbox, ambari helps to launch hadoop:
+For Hortonworks, ambari helps to launch hadoop:
 
 	ambari-agent start
 	ambari-server start
 	
 With both command successfully run you can go to ambari home page at <http://yoursandboxip:8080> to check everything's status. By default ambari disables Hbase, you'll need manually start the `Hbase` service.
+
+For Cloudera, you can skip this step since they're by default activated.
 
 ### Install tomcat
 
@@ -25,8 +29,9 @@ The latest tomcat can be found at <http://tomcat.apache.org/download-70.cgi>, we
 	export CATALINA_HOME=~/apache-tomcat-7.0.56
 
 
-
 ### Install maven:
+
+For Cloudera, you can skip this step since maven is by default installed.
 
 The latest maven can be found at <http://maven.apache.org/download.cgi>, we create a symbolic so that `mvn` can be run anywhere.
 
