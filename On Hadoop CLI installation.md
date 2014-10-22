@@ -6,7 +6,7 @@ Except for some prerequisite software installations, the core of Kylin installat
 
 Running On-Hadoop-CLI installation requires you having access to a hadoop CLI, where you have full permissions to hdfs, hive, hbase and map-reduce. To make things easier we strongly recommend you starting with running Kylin on a hadoop sandbox, like <http://hortonworks.com/products/hortonworks-sandbox/>. In the following tutorial we'll go with **Hortonworks Sandbox 2.1** and **Cloudera QuickStart VM 5.1**.
 
-To avoid permission issue, we suggest you using root account. The password for **Hortonworks Sandbox 2.1** is `hadoop` , for **Cloudera QuickStart VM 5.1** is `cloudera`.
+To avoid permission issue, we suggest you using `root` account. The password for **Hortonworks Sandbox 2.1** is `hadoop` , for **Cloudera QuickStart VM 5.1** is `cloudera`.
 
 ### Start Hadoop
 
@@ -15,7 +15,7 @@ For Hortonworks, ambari helps to launch hadoop:
 	ambari-agent start
 	ambari-server start
 	
-With both command successfully run you can go to ambari home page at <http://yoursandboxip:8080> to check everything's status. By default ambari disables Hbase, you'll need manually start the `Hbase` service.
+With both command successfully run you can go to ambari home page at <http://your_sandbox_ip:8080> to check everything's status. By default ambari disables Hbase, you'll need manually start the `Hbase` service.
 
 For Cloudera, you can skip this step since they're by default activated.
 
