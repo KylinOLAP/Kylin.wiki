@@ -70,8 +70,8 @@ After successfully running the script, please navigate to <http://your_sandbox_i
 
 ### Build Cube in Cubes Tab
 
-![build cube](https://github.com/KylinOLAP/Kylin/blob/gh-pages-backup/docs/installation/cube.png)
+![build cube](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/installation/cube.png)
 ### Check Building Progress in Job Tab
-![check job status](https://github.com/KylinOLAP/Kylin/blob/gh-pages-backup/docs/installation/job.png)
+![check job status](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/installation/job.png)
 ### Query Tables in Query Tab
-![query tables](https://github.com/KylinOLAP/Kylin/blob/gh-pages-backup/docs/installation/query.png)
+![query tables](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/installation/query.png)
