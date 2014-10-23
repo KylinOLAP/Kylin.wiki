@@ -6,4 +6,4 @@
 
 * Can't get master address from ZooKeeper" when installing Kylin on Hortonworks Sandbox
 
-Check out https://github.com/KylinOLAP/Kylin/issues/9.
+> Check out https://github.com/KylinOLAP/Kylin/issues/9.
