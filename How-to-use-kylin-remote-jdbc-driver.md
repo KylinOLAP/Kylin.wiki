@@ -1,3 +1,9 @@
+### Authentication
+Build on kylin authentication restful service. Supported parameters:
+* user : username 
+* password : password
+* ssl: true/false. If true, all the services call will use https.
+
 ### 1. Query with Statement
 ```
         Driver driver = (Driver) Class.forName("com.kylinolap.kylin.jdbc.Driver").newInstance();
@@ -14,6 +20,19 @@
 ```
 
 ### 2. Query with PreparedStatement
+Supported prepared statement parameters:
+* setString
+* setInt
+* setShort
+* setLong
+* setFloat
+* setDouble
+* setBoolean
+* setByte
+* setDate
+* setTime
+* setTimestamp
+
 ```
         Driver driver = (Driver) Class.forName("com.kylinolap.kylin.jdbc.Driver").newInstance();
 
@@ -30,6 +49,9 @@
 ```
 
 ### 3. Get query result metadata
+Kylin jdbc driver supports metadata list methods:
+List catalog, schema, table and column with sql pattern filters(such as %).
+
 ```
         Driver driver = (Driver) Class.forName("com.kylinolap.kylin.jdbc.Driver").newInstance();
 
