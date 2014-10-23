@@ -19,8 +19,9 @@
 
 ### Login
 `POST /user/authentication`
-#### Request Body
-
+#### Header
+Authorization data encoded by basic auth. Header sample:
+Authorization:Basic {data}
 #### Response Sample
 ```sh
 Status: 200OK
