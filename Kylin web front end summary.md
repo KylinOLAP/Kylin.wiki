@@ -16,7 +16,7 @@ Kylin web supports needs of various of roles in BI workflow.
 * Admin: system operation.
 
 ### Tech Overview 
-Kylin web is a one-page application build on top of restful services. Kylin web uses tools from nodejs to manage project and use AngularJS to enable one-page web app. Kylin web uses hot techs of js opensource community, it's easy to catch up and contribute. 
+Kylin web is a one-page application build on top of restful services. Kylin web uses tools from nodejs to manage project and use AngularJS to enable one-page web app. Kylin web uses popular techs from js opensource community making it easy to catch up and contribute. 
 
 ### Highlights:
 * Query utility functions:
@@ -24,7 +24,7 @@ Kylin web is a one-page application build on top of restful services. Kylin web 
     * Query remote/local save.
     * Data grid supporting million level data with easy BI operations
     * Data export
-    * Data visualization(line, bar, pie)
+    * Simple data visualization(line, bar, pie)
 * Cube management:
     * Well-designed cube creation flow
     * Visualization of cube relational structure.
@@ -34,4 +34,4 @@ Kylin web is a one-page application build on top of restful services. Kylin web 
     * Kill
     * Resume
 * Useful admin tools.
-* Good look and feel.
+* Refined look&feel.
