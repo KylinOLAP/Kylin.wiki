@@ -15,9 +15,7 @@ For Hortonworks, ambari helps to launch hadoop:
 	ambari-agent start
 	ambari-server start
 	
-With both command successfully run you can go to ambari home page at <http://your_sandbox_ip:8080> to check everything's status. 
-
-**By default hortonworks ambari disables Hbase, you'll need manually start the `Hbase` service.**
+With both command successfully run you can go to ambari homepage at <http://your_sandbox_ip:8080> to check everything's status. **By default hortonworks ambari disables Hbase, you'll need manually start the `Hbase` service at ambari homepage.**
 
 ![start hbase in ambari](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/installation/starthbase.png)
 
