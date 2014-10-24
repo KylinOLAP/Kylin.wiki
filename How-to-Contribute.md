@@ -23,7 +23,7 @@
 Some potential work items
 * Query Engine
   * Cache generated class, reduce delay into ms level and avoid full GC triggered by perm generation
-  * Derive meaningful cost in OLAP relational operator
+  * [Issue #14](https://github.com/KylinOLAP/Kylin/issues/14) Derive meaningful cost in OLAP relational operator
   * Implement multi-column distinct count
 * Job Engine
   * [Easy] Set replica to 2 for cube files in HDFS, save storage
