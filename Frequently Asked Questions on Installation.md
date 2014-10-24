@@ -7,3 +7,7 @@
 * Can't get master address from ZooKeeper" when installing Kylin on Hortonworks Sandbox
 
 > Check out https://github.com/KylinOLAP/Kylin/issues/9.
+
+* Install scripted finished in my virtual machine, but cannot visit via http://localhost:9080
+
+> Check out https://github.com/KylinOLAP/Kylin/issues/12.
