@@ -25,15 +25,19 @@ Some potential work items
   * Cache generated class, reduce delay into ms level and avoid full GC triggered by perm generation
   * [Issue #14](https://github.com/KylinOLAP/Kylin/issues/14) Derive meaningful cost in OLAP relational operator
   * [Issue #15](https://github.com/KylinOLAP/Kylin/issues/15) Implement multi-column distinct count
+* Metadata
+  * [Issue #7](https://github.com/KylinOLAP/Kylin/issues/7) Merge multiple hbase tables
 * Job Engine
-  * [Easy] Set replica to 2 for cube files in HDFS, save storage
-  * [Easy] Shell command to support kill operation
+  * [Issue #16](https://github.com/KylinOLAP/Kylin/issues/16) Tune HDFS & HBase parameters
+  * [Issue #17](https://github.com/KylinOLAP/Kylin/issues/17) Increase HDFS block size 1GB or close
+  * Shell command to support kill operation
+  * Use DoubleDouble instead of BigDecimal during cube build
   * Drop quartz dependency, assess the cost/benefit first
   * Cardinality run as one step job, allows progress tracking
 * ODBC/JDBC
   * Test Kylin remote JDBC with java report tools
   * Implement ODBC async mode, fetching from Kylin and feeding to client in parallel
 * Benchmark
-  * Benchmark on standard dataset
+  * [Issue #18](https://github.com/KylinOLAP/Kylin/issues/18) Benchmark on standard dataset
 
 
