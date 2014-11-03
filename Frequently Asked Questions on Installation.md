@@ -9,3 +9,8 @@
 * Install scripted finished in my virtual machine, but cannot visit via http://localhost:9080
 
 > Check out https://github.com/KylinOLAP/Kylin/issues/12.
+
+* Map Reduce Job information can't display on sandbox deployment
+
+> Check out https://github.com/KylinOLAP/Kylin/issues/40
+
