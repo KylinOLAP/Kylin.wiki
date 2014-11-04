@@ -24,4 +24,4 @@
 3. Both drivers already be installed on Tableau Server, you properly should be able to publish to there without issues
 
 ## Bug Report
-Mail to  kylinolap@gmail.com
+Open github issue here
