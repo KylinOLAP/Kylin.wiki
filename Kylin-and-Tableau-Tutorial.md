@@ -13,7 +13,6 @@ Refer to wiki page [Kylin ODBC Driver Tutorial](https://github.com/KylinOLAP/Kyl
 > We recommended to use Connect Using Driver instead of Using DSN since Tableau team will not manage your DSN on Tableau Servers.
 
 Connect Using Driver: Select "Other Database(ODBC)" in the left panel and choose KylinODBCDriver in the pop-up window. 
-![](/Users/kejwang/Desktop/1.png)
 
 Enter your Sever location and credentials: server host, port, username and password.
 
@@ -29,14 +28,29 @@ Click "Connect" to get the list of projects that you have permission to access. 
 
 Select `Multiple Tables`, then click `Add Table...` to add a fact table.
 
-** Select Look-up Table**
+**Select Look-up Table**
 
-Click `Add Table...` to add a look-up table. Set up the join clause carefully. `OK` with the warning:
-
-![](/Users/kejwang/Desktop/4.png)
+Click `Add Table...` to add a look-up table. Set up the join clause carefully. `OK` with the warning: "Create a  Tableau data extract to use the full functionality of Tableau".
 
 Keep add tables through click `Add Table...` until all the look-up tables have been added properly.
 
 **Using Connect Live**
 
-![](/Users/kejwang/Desktop/4.jpg)
+There are three types of `Data Connection`. Choose the `Connect Live` option. Then you can enjoy analyzing with Tableau.
+
+**Add additional look-up Tables**
+
+Click `Data` in the top menu bar, select `Edit Tables...` to update the look-up table information.
+
+### Step 4. Using Customized SQL
+To use customized SQL resembles using Single Table/Multiple Tables, except that you just need to paste your SQL in `Custom SQL` tab and take the same instruction as above.
+
+### Step 5. Publish to Tableau Server
+Suppose you have finished making a dashboard with Tableau, you can publish it to Tableau Server.
+Click `Server` in the top menu bar, select `Publish Workbook...`. Then sign in your Tableau Server and prepare to publish. If you're Using Driver Connect instead of DSN connect, you'll need to additionally embed your password in. Click the `Authentication` button at left bottom and select `Embedded Password`. Click `Publish` and you will see the result.
+
+### Tips
+* Hide Table name in Tableau
+
+    * Tableau will display columns be grouped by source table name, but user may want to organize columns with different structure. Using "Group by Folder" in Tableau and Create Folders to group different columns.
+
