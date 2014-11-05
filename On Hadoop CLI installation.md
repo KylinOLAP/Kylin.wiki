@@ -84,3 +84,17 @@ After successfully running the script, please navigate to <http://your_sandbox_i
 ![check job status](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/installation/job.png)
 ### Query Tables in Query Tab
 ![query tables](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/installation/query.png)
+
+## What if I closed my VM?
+
+If you shut down the VM and restarted it, Kylin will not automatically start. Depending on whether you succeed in running the deploy.sh, you should:
+
+### If running deploy.sh failed last time
+1. Kill it if any tomcat instance exist
+2. Start over again
+
+### If running deploy.sh succeeded last time
+1. Kill it if any tomcat instance exist
+2. Make sure Hbase is running
+3. run `export CATALINA_HOME=~/apache-tomcat-7.0.56` in shell
+4. run `sudo -i "${CATALINA_HOME}/bin/startup.sh"`
