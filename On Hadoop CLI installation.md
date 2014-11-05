@@ -96,5 +96,5 @@ If you shut down the VM and restarted it, Kylin will not automatically start. De
 ### If running deploy.sh succeeded last time
 1. Kill it if any tomcat instance exist
 2. Make sure Hbase is running
-3. run `export CATALINA_HOME=~/apache-tomcat-7.0.56` in shell
+3. run `export CATALINA_HOME=~/apache-tomcat-7.0.56`
 4. run `sudo -i "${CATALINA_HOME}/bin/startup.sh"`
