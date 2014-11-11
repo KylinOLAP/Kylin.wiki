@@ -5,7 +5,7 @@ Click the `+Grant` button to grant permission.
 
 There are four different kinds of permissions for a cube. Move your mouse over the `?` icon to see detail information. 
 
-![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/15%20grant%3F.png)
+![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/15%20grantInfo.png)
 
 There are also two types of user that a permission can be granted: `User` and `Role`. `Role` means a group of users who have the same role.
 
