@@ -2,9 +2,9 @@
 ## 1	Environment
 We can open the Kylin’ code directory and read the pom.xml, and find some components version:
 ### 1.1	Install hadoop cluster
-<hadoop2.version>2.4.1</hadoop2.version>
-<hbase-hadoop2.version>0.98.0-hadoop2</hbase-hadoop2.version>
-<hive.version>0.13.0</hive.version>
+&lt;hadoop2.version2.4.1</hadoop2.version>
+&lt;hbase-hadoop2.version>0.98.0-hadoop2</hbase-hadoop2.version>
+&lt;hive.version>0.13.0</hive.version>
 
 Attach:
 1) When you build the cube and get this error: java.net.ConnectException: to 0.0.0.0:10020 failed on connection exception, you can try to change this file.
