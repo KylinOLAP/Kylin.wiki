@@ -55,6 +55,8 @@ Local configuration must be modified to point to your hadoop sandbox (or CLI) ma
 * In **examples/test_case_data/hadoop-site**
    * Find all occurrence of `sandbox` and replace with your hadoop hosts
 
+An alternative to the host replacement is updating your `hosts` file to resolve `sandbox` and `sandbox.hortonworks.com` to the IP of your sandbox machine.
+
 ### Run unit tests
 
 Run a end-to-end cube building test
