@@ -1,10 +1,10 @@
 Off-Hadoop-CLI installation is usually for devlopment use, when developpers want to run kylin test cases or applications at their development machine. The scenario is depicted at https://github.com/KylinOLAP/Kylin#off-hadoop-cli-installation.
 
 
-By following this tutorial, you will be able to build kylin cubes by running a specific test case, and you can further run other test cases against the cubes having been built. **Kylin Web will be bypassed in this tutorial.**, if you do need `Kylin Web` please refer to https://github.com/KylinOLAP/Kylin#on-hadoop-cli-installation.
+By following this tutorial, you will be able to build kylin test cubes by running a specific test case, and you can further run other test cases against the cubes having been built.
 
 
-## Environment (the hadoop CLI)
+## Environment on the Hadoop CLI
 
 Off-Hadoop-CLI installation requires you having a hadoop CLI machine (or a hadoop sandbox) as well as your local develop machine. To make things easier we strongly recommend you starting with running Kylin on a hadoop sandbox, like <http://hortonworks.com/products/hortonworks-sandbox/>. In the following tutorial we'll go with **Hortonworks Sandbox 2.1**. 
 
@@ -17,6 +17,8 @@ In Hortonworks sandbox, ambari helps to launch hadoop:
 	
 With both command successfully run you can go to ambari home page at <http://yoursandboxip:8080> to check everything's status. By default ambari disables Hbase, you'll need manually start the `Hbase` service.
 
+For other hadoop distribution, basically start the hadoop cluster, make sure HDFS, YARN, Hive, HBase are running.
+
 ### Misc
 
 On the CLI side, you'll have to make sure the following requirements are met (skip step 1~3 if you're using hortonworks sandbox):
@@ -27,10 +29,10 @@ On the CLI side, you'll have to make sure the following requirements are met (sk
 4. If you're using a sandbox, check `core-site.xml` in your Hadoop sandbox to ensure fs.defaultFS is set to hdfs://sandbox.hortonworks.com:8020
 
 
-## Environment (local machine)
+## Environment on the local (dev) machine
 
 
-### Install maven:
+### Install maven
 
 The latest maven can be found at <http://maven.apache.org/download.cgi>, we create a symbolic so that `mvn` can be run anywhere.
 
@@ -39,9 +41,7 @@ The latest maven can be found at <http://maven.apache.org/download.cgi>, we crea
 	tar -xzvf apache-maven-3.2.3-bin.tar.gz 
 	ln -s /root/apache-maven-3.2.3/bin/mvn /usr/bin/mvn
 
-
-	
-## Run test cases
+### Compile
 
 First clone the Kylin project to your local:
 
@@ -51,8 +51,20 @@ Install Kylin artifacts to the maven repo
 
 	mvn clean install -DskipTests
 
-Run a end-to-end cube building test
+### Modify local configuration
 
+Local configuration must be modified to point to your hadoop sandbox (or CLI) machine. If you are using a Hortonworks sandbox, this section may be skipped.
+
+* In **examples/test_case_data/kylin.properties**
+   * Find `sandbox` and replace with your hadoop hosts
+   * Find `kylin.job.remote.cli.username` and `kylin.job.remote.cli.password`, fill the user name and password used to login hadoop cluster (for hadoop command execution)
+
+* In **examples/test_case_data/hadoop-site**
+   * Find all occurrence of `sandbox` and replace with your hadoop hosts
+
+### Run unit tests
+
+Run a end-to-end cube building test
  
 	mvn test -Dtest=com.kylinolap.job.BuildCubeWithEngineTest -DfailIfNoTests=false
 	
