@@ -65,3 +65,7 @@ Run other tests, the end-to-end cube building test is exclueded
 
 ### Launch Kylin Web Server
 
+In your IDE, launch `com.kylinolap.rest.DebugTomcat`.
+
+Check Kylin Web available at http://localhost:80
+
