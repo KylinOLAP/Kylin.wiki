@@ -19,17 +19,8 @@ With both command successfully run you can go to ambari home page at <http://you
 
 For other hadoop distribution, basically start the hadoop cluster, make sure HDFS, YARN, Hive, HBase are running.
 
-### Misc
 
-On the CLI side, you'll have to make sure the following requirements are met (skip step 1~3 if you're using hortonworks sandbox):
-
-1. Command `hadoop`, `hive`, `hbase` is workable on your hadoop CLI
-2. `<your sandbox ip> sandbox.hortonworks.com sandbox` is added to /etc/hosts
-3. `username: root, password: hadoop` is added and granted root permissions
-4. If you're using a sandbox, check `core-site.xml` in your Hadoop sandbox to ensure fs.defaultFS is set to hdfs://sandbox.hortonworks.com:8020
-
-
-## Environment on the local (dev) machine
+## Environment on the dev machine
 
 
 ### Install maven
@@ -57,7 +48,7 @@ Local configuration must be modified to point to your hadoop sandbox (or CLI) ma
 
 * In **examples/test_case_data/kylin.properties**
    * Find `sandbox` and replace with your hadoop hosts
-   * Find `kylin.job.remote.cli.username` and `kylin.job.remote.cli.password`, fill the user name and password used to login hadoop cluster (for hadoop command execution)
+   * Find `kylin.job.remote.cli.username` and `kylin.job.remote.cli.password`, fill in the user name and password used to login hadoop cluster for hadoop command execution
 
 * In **examples/test_case_data/hadoop-site**
    * Find all occurrence of `sandbox` and replace with your hadoop hosts
@@ -71,3 +62,6 @@ Run a end-to-end cube building test
 Run other tests, the end-to-end cube building test is exclueded
 
 	mvn test
+
+### Launch Kylin Web Server
+
