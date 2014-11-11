@@ -1,4 +1,4 @@
-= How to install kylin in our Hadoop cluster
+= How to install kylin in your Hadoop cluster
 == 1 Environment
 We can open the Kylin’ code directory and read the pom.xml, and find some components version:
 === 1.1 Install hadoop cluster
