@@ -5,7 +5,7 @@ With help of SequenceIQ, we have put together a fully automated method of creati
 1. Docker (If you don't have Docker installed, follow this [link](https://docs.docker.com/installation/#installation))
 2. Minimum RAM - 4Gb (We'll be running Kylin, Hadoop, HBase & Hive)
 
-
+### Installation
 ```
 docker pull sequenceiq/kylin
 ```
@@ -13,11 +13,9 @@ docker pull sequenceiq/kylin
 Once the container is pulled you are ready to start playing with Kylin. Get the following helper functions from our Kylin GitHub [repository](https://github.com/sequenceiq/docker-kylin/blob/master/ambari-functions) - _(make sure you source it)._
 
 ```
- wget https://github.com/sequenceiq/docker-kylin/blob/master/ambari-functions
- source ambari-functions
-
- # kylin-deploy-cluster <number_of_nodes>
- kylin-deploy-cluster 3
+ $ wget https://github.com/sequenceiq/docker-kylin/blob/master/ambari-functions
+ $ source ambari-functions
+ $ kylin-deploy-cluster 3
 ```
 
 You can specify the number of nodes you'd like to have in your cluster (3 in this case). Once we installed all the necessary Hadoop
@@ -25,14 +23,12 @@ services we'll build Kylin on top of it and then you can reach the UI on:
 ```
 #Ambari Dashboard
 http://<container_ip>:8080
-
 ```
-username/paswword : admin/admin. 
-Make sure HBase is running. 
+Use `admin/admin` to login. Make sure HBase is running. 
+
 ```
 #Kylin Dashboard
 http://<container_ip>:9080
-
 ```
 The default credentials to login are: `admin:KADMIN`. The cluster is pre-populated with sample data and is ready to build cubes as shown [here](https://github.com/KylinOLAP/Kylin/wiki/Kylin-Cube-Creation-Tutorial).
   
