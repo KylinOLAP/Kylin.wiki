@@ -122,6 +122,8 @@ There's one simple pivot and visualization analysis tool in Kylin's web for user
 
    * Line Chart
 
+   ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/web%20tutorial/17%20line-chart.png)
+
 ## 6. Cube Build Job Monitoring
 Monitor and manage cube build process, diagnostic into the detail and even link to Hadoop's job information directly:
 
