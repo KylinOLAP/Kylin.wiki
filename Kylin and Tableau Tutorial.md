@@ -89,8 +89,6 @@ Click `Server` in the top menu bar, select `Publish Workbook...`.
 
 Then sign in your Tableau Server and prepare to publish. 
 
-![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tableau_tutorial/15%20publish-server.jpg)
-
 ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tableau_tutorial/16%20prepare-publish.png)
 
 If you're Using Driver Connect instead of DSN connect, you'll need to additionally embed your password in. Click the `Authentication` button at left bottom and select `Embedded Password`. Click `Publish` and you will see the result.
