@@ -13,7 +13,7 @@ docker pull sequenceiq/kylin
 Once the container is pulled you are ready to start playing with Kylin. Get the following helper functions from our Kylin GitHub [repository](https://github.com/sequenceiq/docker-kylin/blob/master/ambari-functions) - _(make sure you source it)._
 
 ```
- $ wget https://raw.githubusercontent.com/sequenceiq/docker-kylin/master/ambari-functions
+ $ git clone https://github.com/sequenceiq/docker-kylin.git && cd docker-kylin
  $ source ambari-functions
  $ kylin-deploy-cluster 3
 ```
