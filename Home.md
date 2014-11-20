@@ -52,7 +52,7 @@ Applications does not necessarily mean Kylin Web, it can also be any test cases 
 
 ![Off-CLI Installation](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/installation/Picture2.png)
 
-For a hands-on tutorial please visit [Off-Hadoop-CLI installation](https://github.com/KylinOLAP/Kylin/wiki/Off-Hadoop-CLI-Installation)
+For a hands-on tutorial please visit [Off-Hadoop-CLI installation (Dev-Env-Setup)](https://github.com/KylinOLAP/Kylin/wiki/Off-Hadoop-CLI-Installation-(Dev-Env-Setup))
 
 
 ### Resources ###
