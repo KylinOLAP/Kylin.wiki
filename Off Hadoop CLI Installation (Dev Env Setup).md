@@ -69,9 +69,7 @@ Run other tests, the end-to-end cube building test is exclueded
 
 ### Launch Kylin Web Server
 
-In your Eclipse IDE, launch `com.kylinolap.rest.DebugTomcat` with specifying VM arguments "-Dspring.profiles.active=sandbox". 
+In your Eclipse IDE, launch `com.kylinolap.rest.DebugTomcat` with specifying VM arguments "-Dspring.profiles.active=sandbox". (By default Kylin server will listen on 80 port; But if you're running on Mac or Linux as non-root, the server may not start up successfully; in this case please specify the port number as a parameter to `DebugTomcat` class)
 
-By default Kylin server will listen on 80 port; But if you're running on Mac or Linux as non-root, the server may not start up successfully; in this case please pass the port number as a parameter to `DebugTomcat` class;
-
-Check Kylin Web available at http://localhost:<port>
+Check Kylin Web available at http://localhost:80
 
