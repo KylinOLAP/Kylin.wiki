@@ -17,7 +17,7 @@ In Hortonworks sandbox, ambari helps to launch hadoop:
 	ambari-agent start
 	ambari-server start
 	
-With both command successfully run you can go to ambari home page at <http://yoursandboxip:8080> to check everything's status. By default ambari disables Hbase, you'll need manually start the `Hbase` service.
+With both command successfully run you can go to ambari home page at <http://yoursandboxip:8080> (user:admin,password:admin) to check everything's status. By default ambari disables Hbase, you'll need manually start the `Hbase` service.
 
 For other hadoop distribution, basically start the hadoop cluster, make sure HDFS, YARN, Hive, HBase are running.
 
@@ -69,7 +69,7 @@ Run other tests, the end-to-end cube building test is exclueded
 
 ### Launch Kylin Web Server
 
-In your Eclipse IDE, launch `com.kylinolap.rest.DebugTomcat`.
+In your Eclipse IDE, launch `com.kylinolap.rest.DebugTomcat` with specifying VM arguments "-Dspring.profiles.active=sandbox".
 
 Check Kylin Web available at http://localhost:80
 
