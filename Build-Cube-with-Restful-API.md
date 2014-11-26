@@ -10,7 +10,7 @@
 * 	Client can find cube data date ranges in segments information of the cube detaill.
 
 ### 3.	Then submit a build job of the cube. 
-* 	PUT http://yourhost/kylin/api/cubes/{cube_name}/rebuild. For put request body detail please refer to service doc. 
+* 	PUT http://yourhost/kylin/api/cubes/{cube_name}/rebuild. For put request body detail please refer to [service doc](https://github.com/KylinOLAP/Kylin/wiki/Restful-Service-Doc). 
 *   StartTime and endTime should be utc timestamp.
 * 	This method will return a newly created job instance, in which the uuid is the identity of job to track job status.
 
