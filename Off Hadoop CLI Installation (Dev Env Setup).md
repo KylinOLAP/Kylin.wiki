@@ -48,12 +48,12 @@ Install Kylin artifacts to the maven repo
 
 Local configuration must be modified to point to your hadoop sandbox (or CLI) machine. If you are using a Hortonworks sandbox, this section may be skipped.
 
-* In **examples/test_case_data/kylin.properties**
+* In **examples/test_case_data/sandbox/kylin.properties**
    * Find `sandbox` and replace with your hadoop hosts
    * Find `kylin.job.remote.cli.username` and `kylin.job.remote.cli.password`, fill in the user name and password used to login hadoop cluster for hadoop command execution
 
-* In **examples/test_case_data/hadoop-site**
-   * Find all occurrence of `sandbox` and replace with your hadoop hosts
+* In **examples/test_case_data/sandbox**
+   * For each configuration xml file, find all occurrence of `sandbox` and replace with your hadoop hosts
 
 An alternative to the host replacement is updating your `hosts` file to resolve `sandbox` and `sandbox.hortonworks.com` to the IP of your sandbox machine.
 
