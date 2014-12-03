@@ -14,3 +14,7 @@
 
 > Check out https://github.com/KylinOLAP/Kylin/issues/40
 
+* Install Kylin on CDH 5.2 or Hadoop 2.5.x
+
+> Check out discussion: https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/kylin-olap/X0GZfsX1jLc/nzs6xAhNpLkJ
+
