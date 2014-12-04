@@ -15,6 +15,8 @@ Once the container is pulled you are ready to start playing with Kylin. Get the 
 ```
  $ wget https://raw.githubusercontent.com/sequenceiq/docker-kylin/master/ambari-functions
  $ source ambari-functions
+```
+```
  $ kylin-deploy-cluster 3
 ```
 
@@ -28,7 +30,7 @@ Use `admin/admin` to login. Make sure HBase is running.
 
 ```
 #Kylin Dashboard
-http://<container_ip>:9080
+http://<container_ip>:7070
 ```
-The default credentials to login are: `admin:KADMIN`. The cluster is pre-populated with sample data and is ready to build cubes as shown [here](https://github.com/KylinOLAP/Kylin/wiki/Kylin-Cube-Creation-Tutorial).
+The default credentials to login are: `ADMIN:KYLIN`. The cluster is pre-populated with sample data and is ready to build cubes as shown [here](https://github.com/KylinOLAP/Kylin/wiki/Kylin-Cube-Creation-Tutorial).
   
