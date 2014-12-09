@@ -19,12 +19,10 @@
 > Check out discussion: https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/kylin-olap/X0GZfsX1jLc/nzs6xAhNpLkJ
 ```
 I was able to deploy Kylin with following option in POM.
-
 <hadoop2.version>2.5.0</hadoop2.version>
 <yarn.version>2.5.0</yarn.version>
 <hbase-hadoop2.version>0.98.6-hadoop2</hbase-hadoop2.version>
 <zookeeper.version>3.4.5</zookeeper.version>
 <hive.version>0.13.1</hive.version>
-
 My Cluster is running on Cloudera Distribution CDH 5.2.0.
 ```
