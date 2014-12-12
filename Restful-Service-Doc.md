@@ -1069,8 +1069,8 @@ Status: 200OK
 * cubeName - `required` `string` Cube name.
 
 #### Request Body
-* startTime - `required` `long` Start timestamp of data to build.
-* endDate - `required` `long` End timestamp of data to build.
+* startTime - `required` `long` Start timestamp of data to build, e.g. 1388563200000 for 2014-1-1
+* endDate - `required` `long` End timestamp of data to build
 * buildType - `required` `string` Build type: 'BUILD' OR 'MERGE'
 
 #### Response Sample
