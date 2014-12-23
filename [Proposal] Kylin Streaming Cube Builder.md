@@ -1,4 +1,6 @@
-Kylin stream cube builder
+Kylin Streaming Cube Builder
+
+-- By [Brank Shao](https://github.com/branky), 2014-12-22
 
 #Proposal
 Although Kylin provides sub-second OLAP [analysis latency](http://en.wikipedia.org/wiki/Real-time_business_intelligence), [data latency](http://en.wikipedia.org/wiki/Real-time_business_intelligence) is still very long. Because it uses ETL batch generated Hive tables as the source to build cubes. The ETL process usually takes hours to finish and the cube building process itself also needs few hours. User cannot use Kylin to analyze up-to-a-mintue data.
