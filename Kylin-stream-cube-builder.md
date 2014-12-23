@@ -1,0 +1,1 @@
+The original wiki page has been rename to [[Proposal] Kylin Streaming Cube Builder](https://github.com/KylinOLAP/Kylin/wiki/%5BProposal%5D-Kylin-Streaming-Cube-Builder)
