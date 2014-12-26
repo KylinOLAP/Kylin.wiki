@@ -1,4 +1,4 @@
-* Some NPM error causes ERROR exit (中国大陆地区用户请特别注意此问题)?
+#### Some NPM error causes ERROR exit (中国大陆地区用户请特别注意此问题)?
 
   Check out https://github.com/KylinOLAP/Kylin/issues/35
 
