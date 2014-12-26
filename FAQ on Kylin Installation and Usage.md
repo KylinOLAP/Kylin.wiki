@@ -1,6 +1,6 @@
 * Some NPM error causes ERROR exit (中国大陆地区用户请特别注意此问题)?
 
-> Check out https://github.com/KylinOLAP/Kylin/issues/35
+  Check out https://github.com/KylinOLAP/Kylin/issues/35
 
 * Can't get master address from ZooKeeper" when installing Kylin on Hortonworks Sandbox
 
