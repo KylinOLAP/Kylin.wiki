@@ -41,8 +41,8 @@ The latest maven can be found at <http://maven.apache.org/download.cgi>, we crea
 
 	cd ~
 	wget http://apache.mirror.triple-it.nl/maven/maven-3/3.2.5/binaries/apache-maven-3.2.5-bin.tar.gz
-	tar -xzvf apache-maven-3.2.3-bin.tar.gz 
-	ln -s ~/apache-maven-3.2.3/bin/mvn /usr/bin/mvn
+	tar -xzvf apache-maven-3.2.5-bin.tar.gz 
+	ln -s ~/apache-maven-3.2.5/bin/mvn /usr/bin/mvn
 
 
 ### Install npm
