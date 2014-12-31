@@ -15,7 +15,7 @@
 
 ### 2.	Get details of cube. 
 *   `GET http://localhost:7070/kylin/api/cubes?cubeName={cube_name}&limit=15&offset=0`
-*   Client can find cube segment date ranges in segments information of the cube detail.
+*   Client can find cube segment date ranges in returned cube detail.
 *   Example
 ```
     GET http://localhost:7070/kylin/api/cubes?cubeName=test_kylin_cube_with_slr&limit=15&offset=0
@@ -44,8 +44,8 @@
 ```
 
 ### 4.	Track job status. 
-*   GET http://localhost:7070/kylin/api/jobs/1421ea52-d15e-480c-9983-e0549e386bf6
-*   job_status represents current status of job.
+*   `GET http://localhost:7070/kylin/api/jobs/{job_uuid}`
+*   Returned `job_status` represents current status of job.
 
 ### 5.	If the job failed, you can resume the job. 
-*   PUT http://localhost:7070/kylin/api/jobs/1421ea52-d15e-480c-9983-e0549e386bf6/resume
+*   `PUT http://localhost:7070/kylin/api/jobs/{job_uuid}/resume`
