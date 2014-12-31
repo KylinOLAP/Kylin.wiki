@@ -3,19 +3,24 @@
 ### 1.	Authentication
 * 	Currently, Kylin uses [basic authentication](http://en.wikipedia.org/wiki/Basic_access_authentication).
 * 	Add `Authorization` header to first request for authentication
-* 	Or you can do a specific authentication by `POST http://yourhost/kylin/api/user/authentication`
+* 	Or you can do a specific request by `POST http://localhost:7070/kylin/api/user/authentication`
 * 	Once authenticated, client can go subsequent requests with cookies.
 * 	Example
 ```
- 	GET http://localhost:7070/kylin/api/cubes?limit=20&offset=0
+ 	GET http://localhost:7070/kylin/api/user/authentication
  	Authorization:Basic xxxxJD124xxxGFxxxSDF
  	Content-Type: application/json;charset=UTF-8 
 ```
 
-### 2.	Get the specified cube. 
-* 	GET http://yourhost/kylin/api/cubes?cubeName={cube_name}&limit=15&offset=0. 
-* 	Client can find cube data date ranges in segments information of the cube detaill.
-
+### 2.	Get details of cube. 
+* 	`GET http://localhost:7070/kylin/api/cubes?cubeName={cube_name}&limit=15&offset=0`
+* 	Client can find cube segment date ranges in segments information of the cube detail.
+* 	Example
+```
+ 	GET http://localhost:7070/kylin/api/cubes?cubeName=test_kylin_cube_with_slr&limit=15&offset=0
+ 	Authorization:Basic xxxxJD124xxxGFxxxSDF
+ 	Content-Type: application/json;charset=UTF-8 
+```
 ### 3.	Then submit a build job of the cube. 
 * 	PUT http://yourhost/kylin/api/cubes/{cube_name}/rebuild. For put request body detail please refer to [service doc](https://github.com/KylinOLAP/Kylin/wiki/Restful-Service-Doc). 
 *   StartTime and endTime should be utc timestamp.
