@@ -1,9 +1,15 @@
 ## Build Cube with Kylin Api
 
-### 1.	Login
-* 	POST http://yourhost/kylin/api/user/authentication
-* 	Currently, kylin uses [basic authentication](http://en.wikipedia.org/wiki/Basic_access_authentication).
-* 	After auth, client should go f ollowing requests with cookies. 
+### 1.	Authentication
+* 	Currently, Kylin uses [basic authentication](http://en.wikipedia.org/wiki/Basic_access_authentication).
+* 	Add `Authorization` header to first request for authentication
+* 	Or you can do a specific authentication by `POST http://yourhost/kylin/api/user/authentication`
+* 	Once authenticated, client can go subsequent requests with cookies.
+
+**Example**
+    GET http://localhost:7070/kylin/api/cubes?limit=20&offset=0
+    Authorization:Basic xxxxJD124xxxGFxxxSDF
+    Content-Type: application/json;charset=UTF-8 
 
 ### 2.	Get the specified cube. 
 * 	GET http://yourhost/kylin/api/cubes?cubeName={cube_name}&limit=15&offset=0. 
