@@ -1,4 +1,3 @@
-## Build Cube with Kylin API
 
 ### 1.	Authentication
 *   Currently, Kylin uses [basic authentication](http://en.wikipedia.org/wiki/Basic_access_authentication).
