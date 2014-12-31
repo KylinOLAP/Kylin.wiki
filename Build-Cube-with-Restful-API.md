@@ -6,7 +6,7 @@
 *   Once authenticated, client can go subsequent requests with cookies.
 *   Example
 ```
-    GET http://localhost:7070/kylin/api/user/authentication
+    POST http://localhost:7070/kylin/api/user/authentication
 
     Authorization:Basic xxxxJD124xxxGFxxxSDF
     Content-Type: application/json;charset=UTF-8
