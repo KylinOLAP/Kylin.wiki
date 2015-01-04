@@ -11,5 +11,5 @@ mvn test -P sandbox
 * 	Import the hbase data from a tar ball from local: examples/test_case_data/minicluster/hbase-export.tar.gz (the hbase-export.tar.gz will be updated on complete of running BuildCubeWithEngineTest）
 * 	After all test cases be completed, shutdown minicluster and cleanup KylinConfig cache;
 
-### To use this in a test case, you need:
+### To ensure Mini cluster can run successfully, you need:
 * 	Make sure JAVA_HOME is properly set; 
