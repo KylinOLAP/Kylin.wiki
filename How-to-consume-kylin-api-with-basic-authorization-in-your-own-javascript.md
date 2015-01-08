@@ -1,15 +1,15 @@
 Kypin securicty authorization is based on basic access authorization, so when you want to use API in your javascript,you need to involve the authorization info in http headers.
 
 
-Here is a demo show how to use Kylin-QA Query API.
+Here is a demo show how to use Kylin Query API.
 ------------------------------------------------------------------------------------------------------------------
 $.ajaxSetup({
-      headers: { 'Authorization': "Basic eWFu**********Xb3JsZA==", 'Content-Type': 'application/json;charset=utf-8' } // use your own authorization code here
+      headers: { 'Authorization': "Basic eWFu**********X***ZA==", 'Content-Type': 'application/json;charset=utf-8' } // use your own authorization code here
     });
     var request = $.ajax({
-       url: "http://kylin-qa.corp.ebay.com/kylin/api/query",
+       url: "http://hostname/kylin/api/query",
        type: "POST",
-       data: '{"sql":"select count(*) from PL_KWSLRITM_SUMMARY;","offset":0,"limit":50000,"acceptPartial":true,"project":"Nous"}',
+       data: '{"sql":"select count(*) from SUMMARY;","offset":0,"limit":50000,"partial":true,"project":"test"}',
        dataType: "json"
     });
     request.done(function( msg ) {
