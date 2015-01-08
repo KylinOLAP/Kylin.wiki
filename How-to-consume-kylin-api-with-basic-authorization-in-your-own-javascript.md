@@ -2,7 +2,7 @@ Kypin securicty authorization is based on basic access authorization, so when yo
 
 
 Here is a demo show how to use Kylin Query API.
-------------------------------------------------------------------------------------------------------------------
+`------------------------------------------------------------------------------------------------------------------
 $.ajaxSetup({
       headers: { 'Authorization': "Basic eWFu**********X***ZA==", 'Content-Type': 'application/json;charset=utf-8' } // use your own authorization code here
     });
@@ -19,7 +19,7 @@ $.ajaxSetup({
        alert( "Request failed: " + textStatus );
   });
 
------------------------------------------------------------------------------------------------------------------- 
+------------------------------------------------------------------------------------------------------------------` 
 
 
 For what is basic access authorization ,click here http://en.wikipedia.org/wiki/Basic_access_authentication
