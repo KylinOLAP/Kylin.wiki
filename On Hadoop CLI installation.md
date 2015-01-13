@@ -64,7 +64,7 @@ First clone the Kylin project to your local:
 Go into the folder and run deploy script:
 	
 	cd Kylin/
-	./deploy.sh
+	./sandbox_deploy.sh
 
 If you meet any problems, please check [FAQ](https://github.com/KylinOLAP/Kylin/wiki/Frequently-Asked-Questions-on-Installation) first.
 This script will help to:
