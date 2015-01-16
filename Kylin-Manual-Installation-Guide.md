@@ -6,10 +6,10 @@ This article is for hadoop experts who what to deploy Kylin on his own hadoop cl
 ## Difference compared to [On-Hadoop-CLI-installation](https://github.com/KylinOLAP/Kylin/wiki/On-Hadoop-CLI-installation)
 On-Hadoop-CLI-installation is meant to help fresh users to try out Kylin installation on their **sandbox**(hpd or cloudera). It's an automated script that minimize users' interference. However, it might fail in the face of a real, complicated Hadoop cluster environment. Advanced Kylin users are highly recommended to follow this wiki to accommodate Kylin into their own environment.
 
-# Prerequisites
+# PREREQUISITES
 * Tomcat installed, with CATALINA_HOME exported. ([quick help](https://github.com/KylinOLAP/Kylin/wiki/On-Hadoop-CLI-installation#install-tomcat))
 * Maven installed, with `mvn` command accessible at shell. ([quick help](https://github.com/KylinOLAP/Kylin/wiki/On-Hadoop-CLI-installation#install-maven)) 
 * Npm installed, with command `npm` accessible at shell. ([quick help](https://github.com/KylinOLAP/Kylin/wiki/On-Hadoop-CLI-installation#install-npm))
 * Kylin git repo cloned.
 
-# Steps
+# STEPS
