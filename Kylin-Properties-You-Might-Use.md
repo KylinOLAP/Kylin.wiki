@@ -1,7 +1,0 @@
-| key name           | value syntax                                                                                                                                                       |
-|--------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| kylin.metadata.url | htable_name@hbase:zookeeper_host:zookeeper_port:/zookeeper_znode_parent   kylin.metadata.url=kylin_metadata_qa@hbase:/sandbox.hortonworks.com:2181:/hbase-unsecure |
-|                    |                                                                                                                                                                    |
-|                    |                                                                                                                                                                    |
-|                    |                                                                                                                                                                    |
-|                    |                                                                                                                                                                    |
