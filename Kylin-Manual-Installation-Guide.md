@@ -23,17 +23,19 @@ Running package.sh will build both parts and combine them to a single kylin.war.
 
 ### 2.Customize kylin configuration files 
 
-Kylin's configuration file includes a kylin.properties and a kylin_job_conf.xml for MR job settings. You can find a template for these two configuration files in $KYLIN_HOME/examples/test_case_data/sandbox/. They're almost ready to use, the only thing you need to do is copy them to a configuration folder(we suggest /etc/kylin) and replace every "sandbox" in kylin.properties with the real hostname of your server.
+Kylin's configuration file includes a kylin.properties and a kylin_job_conf.xml for MR job settings. You can find a template for these two configuration files in $KYLIN_HOME/examples/test_case_data/sandbox/. They're almost ready to use, the only thing you need to do is copy them to a configuration folder(we suggest /etc/kylin, if you choose not to use it, you'll replace the "/etc/kylin" with yours in later occurrence) and replace every "sandbox" in kylin.properties with the real hostname of your server.
+
+When you find you cubes's expansion rate too large, you'll need to consider enabling LZO compression by modifying kylin_job_conf.xml, checkout [this article ](https://github.com/KylinOLAP/Kylin/wiki/Enabling-LZO-compression) to find how.
 
 ### 3. Prepare tomcat
 * Copy $KYLIN_HOME/server/target/kylin.war to $CATALINA_HOME/webapps/, change kylin.war's mode to 644 in case tomcat have no access to it.
-* By default tomcat uses port 8080 and several other ports, however these ports are already occupied in many hadoop sandboxes. For example, port 8080 is used by ambari on hortonworks sandbox. So you need to modify port if necessary. If you're not familiar with this, you can choose to overwrite $CATALINA_HOME/conf/server.xml with $KYLIN_HOME/deploy/server.xml. With our server.xml, kylin will run on port 7070.
+* By default tomcat uses port 8080 as well as several other ports. However, these ports are already occupied in many hadoop sandboxes. For example, port 8080 is used by ambari on hortonworks sandbox. So you need to modify port if necessary. If you're not familiar with this, you can choose to overwrite $CATALINA_HOME/conf/server.xml with $KYLIN_HOME/deploy/server.xml. With our server.xml, kylin will run on port 7070.
 
 ### 4. Run tomcat with Hbase Runjar
 
-Hadoop configurations are difficult to get. Plus, some of the properties are secretly assigned in hadoop/hbase shell script. For example, in hdp 2.2, there is a system property called hdp.version, which we can only get by running hbase or hadoop shell command. 
+The location of all hadoop/hbase configurations are difficult to get. Plus, some of the system properties are secretly set in hadoop/hbase shell command. For example, in hdp 2.2, there is a system property called hdp.version, which we cannot get until running hbase or hadoop shell command. 
 
-To save all these troubles, we use hbase runjar to start tomcat. In this way we no longer need to explicitly configure hadoop related classpath for tomcat, hbase command will do all the dirty tasks for us:
+To save all these troubles, we use hbase runjar to start tomcat. In this way we no longer need to explicitly configure hadoop/hbase related classpath for tomcat, hbase command will do all the dirty tasks for us:
 
 > export HBASE_CLASSPATH_PREFIX=/etc/kylin:${CATALINA_HOME}/bin/bootstrap.jar:${CATALINA_HOME}/bin/tomcat-juli.jar:${CATALINA_HOME}/lib/*:$HBASE_CLASSPATH_PREFIX
 
