@@ -25,7 +25,7 @@ Running package.sh will build both parts and combine them to a single kylin.war.
 
 Kylin's configuration file includes a kylin.properties and a kylin_job_conf.xml for MR job settings. You can find a template for these two configuration files in $KYLIN_HOME/examples/test_case_data/sandbox/. They're almost ready to use, the only thing you need to do is copy them to a configuration folder(we suggest /etc/kylin, if you choose not to use it, you'll replace the "/etc/kylin" with yours in later occurrence) and replace every "sandbox" in kylin.properties with the real hostname of your server.
 
-When you find you cubes's expansion rate too large, you'll need to consider enabling LZO compression by modifying kylin_job_conf.xml, checkout [this article ](https://github.com/KylinOLAP/Kylin/wiki/Enabling-LZO-compression) to find how.
+When you find you cubes's expansion rate too large, you'll need to consider enabling LZO compression by modifying kylin_job_conf.xml, checkout [this article ](https://github.com/KylinOLAP/Kylin/wiki/Enabling-LZO-compression) to find how. For test cubes you can safely ignore this.
 
 ### 3. Prepare tomcat
 * Copy $KYLIN_HOME/server/target/kylin.war to $CATALINA_HOME/webapps/, change kylin.war's mode to 644 in case tomcat have no access to it.
