@@ -4,7 +4,7 @@ LZO compression can be leveraged to compress the output of MR jobs, as well as h
 
 To enable LZO in Kylin, there are three steps:
 
-1. Make sure LZO is working in your environment
+* Make sure LZO is working in your environment
 
 we have a simple tool to test whether LZO is well installed and configured in your environment(we only test it on the hadoop CLI that you deployed Kylin), Just run"
 
@@ -12,11 +12,11 @@ we have a simple tool to test whether LZO is well installed and configured in yo
 
 If the program prints "ZO supported by current env? true", you're good to go.
 
-2. Modify kylin_job_conf.xml
+* Modify kylin_job_conf.xml
 
 You'll need to stop Kylin first by running `./kylin.sh stop`, and then modify /etc/kylin/kylin_job_conf.xml by uncommenting some configuration entries related to LZO compression. 
 
-3. export KYLIN_LD_LIBRARY_PATH to carry your native library paths
+* export KYLIN_LD_LIBRARY_PATH to carry your native library paths
 
 Before running `./kylin.sh start` again, you'll need to export KYLIN_LD_LIBRARY_PATH to carry your LZO native library paths. If you are not sure where it is, you can simply find it in /tmp/kylin_retrieve.sh, Kylin retrieved this from hbase, normally this should work. Here's an example for hdf 2.1:
 
