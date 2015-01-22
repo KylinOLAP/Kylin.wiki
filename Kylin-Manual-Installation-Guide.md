@@ -43,10 +43,13 @@ This is job jar that Kylin uses for MR jobs. You need to copy $KYLIN_HOME/job/ta
 
 This is a hbase coprocessor jar that Kylin will put on hbase. It is used for performance boosting. You need to copy $KYLIN_HOME/storage/target/kylin-coprocessor-latest.jar to /tmp/kylin/
 
-### 5. Run tomcat with Hbase Runjar
+### 5. Start Kylin
 
-The location of all hadoop/hbase configurations are difficult to get. Plus, some of the system properties are secretly set in hadoop/hbase shell command. For example, in hdp 2.2, there is a system property called hdp.version, which we cannot get until running hbase or hadoop shell command. 
-
-To save all these troubles, we use hbase runjar to start tomcat. In this way we no longer need to explicitly configure hadoop/hbase related classpath for tomcat, hbase command will do all the dirty tasks for us:
+Start Kylin with
 
 `./kylin.sh start`
+
+and stop Kylin with
+
+`./Kylin.sh stop`
+
