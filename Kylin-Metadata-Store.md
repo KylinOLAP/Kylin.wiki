@@ -17,10 +17,10 @@ In such cases, assuming you're on the hadoop CLI(or sandbox) where you ran deplo
 
 `mkdir ~/meta_dump`
 
-`hbase  org.apache.hadoop.util.RunJar  PATH_TO_KYLIN_FOLDER/common/target/kylin-common-x.x.x-SNAPSHOT.jar com.kylinolap.common.persistence.ResourceTool  copy /etc/kylin/kylin.properties ~/meta_dump `
+`hbase  org.apache.hadoop.util.RunJar  PATH_TO_KYLIN_FOLDER/job/target/kylin-job-x.x.x-SNAPSHOT-job.jar com.kylinolap.common.persistence.ResourceTool  copy /etc/kylin/kylin.properties ~/meta_dump `
 
 to dump your metadata to your local folder ~/meta_dump, and you can use:
 
-`hbase  org.apache.hadoop.util.RunJar  PATH_TO_KYLIN_FOLDER/common/target/kylin-common-x.x.x-SNAPSHOT.jar com.kylinolap.common.persistence.ResourceTool  copy ~/meta_dump /etc/kylin/kylin.properties  `
+`hbase  org.apache.hadoop.util.RunJar  PATH_TO_KYLIN_FOLDER/job/target/kylin-job-x.x.x-SNAPSHOT-job.jar com.kylinolap.common.persistence.ResourceTool  copy ~/meta_dump /etc/kylin/kylin.properties  `
 
 to conversely upload the metadata in ~/meta_dump to your hbase. In such way you can even modify your metadata manually, but this is not suggested unless you're an expert on this.
