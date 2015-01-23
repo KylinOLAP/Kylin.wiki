@@ -66,6 +66,16 @@ Go into the folder and run deploy script:
 	cd Kylin/
 	./sandbox_deploy.sh
 
+After successfully deployed, you can start run with:
+	
+	cd Kylin/
+	./kylin.sh start
+
+And later stop it by:
+	
+	cd Kylin/
+	./kylin.sh stop
+
 If you meet any problems, please check [FAQ](https://github.com/KylinOLAP/Kylin/wiki/Frequently-Asked-Questions-on-Installation) first.
 This script will help to:
 
