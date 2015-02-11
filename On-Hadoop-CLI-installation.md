@@ -76,7 +76,7 @@ And later stop it by:
 	cd Kylin/
 	./kylin.sh stop
 
-If you meet any problems, please check [FAQ](https://github.com/KylinOLAP/Kylin/wiki/Frequently-Asked-Questions-on-Installation) first.
+If you meet any problems, please check [FAQ](https://github.com/KylinOLAP/Kylin/wiki/FAQ-on-Kylin-Installation-and-Usage) first.
 This script will help to:
 
 1. Check your environment
