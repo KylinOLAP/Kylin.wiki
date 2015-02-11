@@ -66,6 +66,8 @@ Go into the folder and run deploy script:
 	cd Kylin/
 	./sandbox_deploy.sh
 
+At this point, if you're installing Kylin on a cluster, please take a look at this:[a limitation](https://issues.apache.org/jira/browse/KYLIN-604), If you're using a sandbox, please just go ahead.
+
 After successfully deployed, you can start run with:
 	
 	cd Kylin/
