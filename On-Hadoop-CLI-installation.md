@@ -89,6 +89,8 @@ This script will help to:
 
 After successfully running the script, please navigate to <http://your_hostname:7070> to build your cube and query it. The username/password is ADMIN/KYLIN
 
+If you want to check detail log, you can find it at ${CATALINA_HOME}/logs/kylin.log
+
 ### Build Cube in Cubes Tab
 
 ![build cube](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/installation/cube.png)
