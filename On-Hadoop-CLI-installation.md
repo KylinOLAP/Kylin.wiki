@@ -1,5 +1,4 @@
-> For Version: v0.6.6
-> Tested: HDP 2.1/2.2 sandbox, HDP 2.2 Cluster
+> For Version: v0.6.6, tested: HDP 2.1/2.2 sandbox, HDP 2.2 Cluster
 
 
 On-Hadoop-CLI installation is for demo use, or for those who want to host their own web site to provide Kylin service. The scenario is depicted at https://github.com/KylinOLAP/Kylin#on-hadoop-cli-installation.
