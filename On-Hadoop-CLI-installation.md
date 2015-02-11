@@ -64,7 +64,7 @@ First clone the Kylin project to your local:
 Go into the folder and run deploy script:
 	
 	cd Kylin/
-	./sandbox_deploy.sh
+	./deploy.sh
 
 At this point, if you're installing Kylin on a cluster, please take a look at this:[a limitation](https://issues.apache.org/jira/browse/KYLIN-604), If you're using a sandbox, please just go ahead.
 
@@ -87,7 +87,7 @@ This script will help to:
 3. Create empty cubes for these tables
 4. Lauch a one-stop website to build cubes & query tables
 
-After successfully running the script, please navigate to <http://your_sandbox_ip:7070> to build your cube and query it. The username/password is ADMIN/KYLIN
+After successfully running the script, please navigate to <http://your_hostname:7070> to build your cube and query it. The username/password is ADMIN/KYLIN
 
 ### Build Cube in Cubes Tab
 
