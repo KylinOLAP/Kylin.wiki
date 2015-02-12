@@ -24,6 +24,17 @@
 
 ### Login
 `POST /user/authentication`
+
+for example: 
+```sh
+curl -c /path/to/cookiefile.txt -X POST -H "Authorization: Basic XXXXXXXXX" -H 'Content-Type: application/json' http://<host>:<port>/kylin/api/user/authentication
+```
+
+If login successfully, the JSESSIONID will be saved into the cookie file; In the subsequent http requests, attach the cookie, for example:
+```sh
+curl -b /path/to/cookiefile.txt -X PUT -H 'Content-Type: application/json' -d '{"startTime":'1423526400000', "endTime":'1423526400', "buildType":"BUILD"}' http://<host>:<port>/kylin/api/cubes/your_cube/rebuild
+```
+
 #### Header
 Authorization data encoded by basic auth. Header sample:
 Authorization:Basic {data}
@@ -1075,7 +1086,7 @@ Status: 200OK
 
 #### Request Body
 * startTime - `required` `long` Start timestamp of data to build, e.g. 1388563200000 for 2014-1-1
-* endDate - `required` `long` End timestamp of data to build
+* endTime - `required` `long` End timestamp of data to build
 * buildType - `required` `string` Build type: 'BUILD' OR 'MERGE'
 
 #### Response Sample
