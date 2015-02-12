@@ -30,10 +30,10 @@ For Cloudera, you can skip this step since they're by default activated.
 
 The latest tomcat can be found at <http://tomcat.apache.org/download-70.cgi>, we need the variable `CATALINA_HOME` exported.
 
-	cd ~
-	wget http://apache.cs.uu.nl/tomcat/tomcat-7/v7.0.57/bin/apache-tomcat-7.0.57.tar.gz
-	tar -xzvf apache-tomcat-7.0.57.tar.gz
-	export CATALINA_HOME=~/apache-tomcat-7.0.57-tomcat-7.0.59``
+`cd ~`
+`wget http://apache.mirrors.lucidnetworks.net/tomcat/tomcat-7/v7.0.59/bin/apache-tomcat-7.0.59.tar.gz`
+`tar -xzvf apache-tomcat-7.0.59.tar.gz`
+`export CATALINA_HOME=~/apache-tomcat-7.0.59`
 
 
 ### Install maven:
