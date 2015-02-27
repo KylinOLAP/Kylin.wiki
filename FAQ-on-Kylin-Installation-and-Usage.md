@@ -26,4 +26,4 @@ My Cluster is running on Cloudera Distribution CDH 5.2.0.
 HBase (as of writing) allocates one thread per region when bulk loading a HTable. Try reduce the number of regions of your cube by setting its "capacity" to "MEDIUM" or "LARGE". Also tweaks OS & JVM can allow more threads, for example see [this article](http://blog.egilh.com/2006/06/2811aspx.html).
 
 #### Failed to run BuildCubeWithEngineTest, saying failed to connect to hbase while hbase is active
-User may get this error when first time run this, please check the error trace to see whether it failed to access a folder like "/hadoop/hbase/local/jars"; If that doesn't exist, run "sudo mkdir -p /hadoop/hbase/local/jars".
+User may get this error when first time run hbase client, please check the error trace to see whether there is an error saying couldn't access a folder like "/hadoop/hbase/local/jars"; If that folder doesn't exist, create it.
