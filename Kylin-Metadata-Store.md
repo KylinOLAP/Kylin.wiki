@@ -1,4 +1,4 @@
-Kylin organizes all of its metadata(including cube descriptions and instances, projects, inverted index description and instances, jobs, tables and dictionaries) as a hierarchy file system. However, Kylin uses hbase to store it, rather than local file system. If you check your kylin configuration file (usually in /etc/kylin/kylin.properties) you will find such a line:
+Kylin organizes all of its metadata(including cube descriptions and instances, projects, inverted index description and instances, jobs, tables and dictionaries) as a hierarchy file system. However, Kylin uses hbase to store it, rather than normal file system. If you check your kylin configuration file(kylin.properties) you will find such a line:
 
 `# The metadata store in hbase`
 `kylin.metadata.url=kylin_metadata_qa@hbase:sandbox.hortonworks.com:2181:/hbase-unsecure`
@@ -7,13 +7,8 @@ This indicates that the metadata will be saved as a htable called `kylin_metadat
 
 # Backup Metadata Store
 
-Sometimes you need to backup the kylin metadata from hbase to your disk file system, typical scenarios are:
-
-1. You need to erase all hbase tables(or re-install hbase), but you still want to save Kylin metadata, especially your cube definitions for future use)
-
-2. After upgrading Kylin, you want to re-run the deploy script, which will override everything in the same hbase metadata store, you need to backup your current metadata and restore it after you finish deploying again.
-
-In such cases, assuming you're on the hadoop CLI(or sandbox) where you ran deploy.sh, you can use:
+Sometimes you need to backup the Kylin's Metadata Store from hbase to your disk file system.
+In such cases, assuming you're on the hadoop CLI(or sandbox) where you deployed Kylin, you can use:
 
 `mkdir ~/meta_dump`
 
