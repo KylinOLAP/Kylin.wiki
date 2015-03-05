@@ -12,7 +12,7 @@ In such cases, assuming you're on the hadoop CLI(or sandbox) where you deployed 
 
 `mkdir ~/meta_dump`
 
-`hbase  org.apache.hadoop.util.RunJar  PATH_TO_KYLIN_FOLDER/job/target/kylin-job-x.x.x-SNAPSHOT-job.jar com.kylinolap.common.persistence.ResourceTool  copy /etc/kylin/kylin.properties ~/meta_dump `
+`hbase  org.apache.hadoop.util.RunJar  PATH_TO_KYLIN_JOB_JAR_FOLDER/kylin-job-x.x.x-SNAPSHOT-job.jar com.kylinolap.common.persistence.ResourceTool  copy PATH_TO_KYLIN_CONFIG/kylin.properties ~/meta_dump `
 
 to dump your metadata to your local folder ~/meta_dump.
 
@@ -22,10 +22,10 @@ In case you find your metadata store messed up, and you want to restore to a pre
 
 first clean up the metadata store:
 
-`hbase  org.apache.hadoop.util.RunJar  PATH_TO_KYLIN_FOLDER/job/target/kylin-job-x.x.x-SNAPSHOT-job.jar com.kylinolap.common.persistence.ResourceTool  reset  `
+`hbase  org.apache.hadoop.util.RunJar PATH_TO_KYLIN_JOB_JAR_FOLDER/kylin-job-x.x.x-SNAPSHOT-job.jar com.kylinolap.common.persistence.ResourceTool  reset  `
 
 then upload the backup metadata in ~/meta_dump to Kylin's metadata store:
 
-`hbase  org.apache.hadoop.util.RunJar  PATH_TO_KYLIN_FOLDER/job/target/kylin-job-x.x.x-SNAPSHOT-job.jar com.kylinolap.common.persistence.ResourceTool  copy ~/meta_dump /etc/kylin/kylin.properties  `
+`hbase  org.apache.hadoop.util.RunJar  PATH_TO_KYLIN_JOB_JAR_FOLDER/kylin-job-x.x.x-SNAPSHOT-job.jar com.kylinolap.common.persistence.ResourceTool  copy ~/meta_dump PATH_TO_KYLIN_CONFIG/kylin.properties  `
 
 
