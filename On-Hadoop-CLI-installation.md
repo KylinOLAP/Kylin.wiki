@@ -1,3 +1,5 @@
+>For new users: Please go with v0.7.x, binary package and installation guide here: 
+
 > For Version: v0.6.6, tested: HDP 2.1/2.2 sandbox, HDP 2.1 Cluster
 
 
