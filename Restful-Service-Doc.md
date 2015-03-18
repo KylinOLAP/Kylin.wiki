@@ -1795,7 +1795,7 @@ Status: 200OK
 `GET /{jobId}/steps/{stepId}/output`
 #### Path Variable
 * jobId - `required` `string` Job id.
-* stepId - `required` `int` Step id.
+* stepId - `required` `string` Step id; the step id is composed by jobId with step sequence id; for example, the jobId is "fb479e54-837f-49a2-b457-651fc50be110", its 3rd step id is "fb479e54-837f-49a2-b457-651fc50be110-3", 
 
 #### Response Sample
 ```sh
