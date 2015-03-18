@@ -2,13 +2,21 @@
 Build on kylin authentication restful service. Supported parameters:
 * user : username 
 * password : password
-* ssl: true/false. If true, all the services call will use https.
+* ssl: true/false. Default be false; If true, all the services call will use https.
+
+### Connection URL format:
+jdbc:kylin://<hostname>:<port>/<kylin_project_name>
+If "ssl" = true, the <port> should be the HTTPS's listen port; 
+If <port> is not specified, will use default port: HTTP 80, HTTPS 443;
 
 ### 1. Query with Statement
 ```
-        Driver driver = (Driver) Class.forName("com.kylinolap.kylin.jdbc.Driver").newInstance();
+        Driver driver = (Driver) Class.forName("org.apache.kylin.jdbc.Driver").newInstance();
 
-        Connection conn = driver.connect("jdbc:kylin://test_url/test_db", null);
+        Properties info = new Properties();
+        info.put("user", "ADMIN");
+        info.put("password", "KYLIN");
+        Connection conn = driver.connect("jdbc:kylin://localhost:7070/kylin_project_name", info);
         Statement state = conn.createStatement();
         ResultSet resultSet = state.executeQuery("select * from test_table");
 
@@ -34,9 +42,11 @@ Supported prepared statement parameters:
 * setTimestamp
 
 ```
-        Driver driver = (Driver) Class.forName("com.kylinolap.kylin.jdbc.Driver").newInstance();
-
-        Connection conn = driver.connect("jdbc:kylin://test_url/test_db", null);
+        Driver driver = (Driver) Class.forName("org.apache.kylin.jdbc.Driver").newInstance();
+        Properties info = new Properties();
+        info.put("user", "ADMIN");
+        info.put("password", "KYLIN");
+        Connection conn = driver.connect("jdbc:kylin://localhost:7070/kylin_project_name", info);
         PreparedStatement state = conn.prepareStatement("select * from test_table where id=?");
         state.setInt(1, 10);
         ResultSet resultSet = state.executeQuery();
@@ -53,9 +63,11 @@ Kylin jdbc driver supports metadata list methods:
 List catalog, schema, table and column with sql pattern filters(such as %).
 
 ```
-        Driver driver = (Driver) Class.forName("com.kylinolap.kylin.jdbc.Driver").newInstance();
-
-        Connection conn = driver.connect("jdbc:kylin://test_url/test_db", null);
+        Driver driver = (Driver) Class.forName("org.apache.kylin.jdbc.Driver").newInstance();
+        Properties info = new Properties();
+        info.put("user", "ADMIN");
+        info.put("password", "KYLIN");
+        Connection conn = driver.connect("jdbc:kylin://localhost:7070/kylin_project_name", info);
         Statement state = conn.createStatement();
         ResultSet resultSet = state.executeQuery("select * from test_table");
 
