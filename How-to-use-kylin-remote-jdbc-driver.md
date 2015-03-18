@@ -8,9 +8,9 @@ Build on kylin authentication restful service. Supported parameters:
 ```
 jdbc:kylin://<hostname>:<port>/<kylin_project_name>
 ```
-* If "ssl" = true, the <port> should be the HTTPS's listen port; 
-* If <port> is not specified, will use default port: HTTP 80, HTTPS 443;
-* The project name must be specified and ensure it exist in Kylin server;
+* If "ssl" = true, the "port" should be the HTTPS's listen port; 
+* If "port" is not specified, the driver will use default port: HTTP 80, HTTPS 443;
+* The "kylin_project_name" must be specified and user need ensure it exists in Kylin server;
 
 ### 1. Query with Statement
 ```
