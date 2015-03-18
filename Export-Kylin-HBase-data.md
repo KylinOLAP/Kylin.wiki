@@ -4,8 +4,10 @@ Kylin persists all data (meta data and cube) in HBase; You may want to export th
 
 Steps:
 
-1. Cleanup unused cubes to save storage space (be cautious on production!): run the following command in hbase CLI: `hbase org.apache.hadoop.util.RunJar /path/kylin-job-(version)-job.jar com.kylinolap.job.hadoop.cube.StorageCleanupJob --delete true';
-
+1. Cleanup unused cubes to save storage space (be cautious on production!): run the following command in hbase CLI: 
+```
+hbase org.apache.hadoop.util.RunJar /path/kylin-job-(version)-job.jar org.apache.kylin.job.hadoop.cube.StorageCleanupJob --delete true
+```
 2. List all HBase tables, iterate and then export each Kylin table to HDFS; See https://hbase.apache.org/book/ops_mgt.html#export
 
 3. Copy the export folder from HDFS to local file system, and then archive it;
