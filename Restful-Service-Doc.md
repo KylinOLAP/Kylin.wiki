@@ -1302,7 +1302,17 @@ Status: 200OK
 * cubeName - `required` `string` Cube name.
 
 #### Response Sample
-<Similar as "Enable Cube">
+(Same as "Enable Cube")
+
+
+### Purge Cube
+`PUT /cubes/{cubeName}/purge`
+#### Path variable
+* cubeName - `required` `string` Cube name.
+
+#### Response Sample
+(Same as "Enable Cube")
+
 
 ### Enable Cube
 `PUT /cubes/{cubeName}/enable`
@@ -1322,7 +1332,7 @@ Status: 200OK
    "version":null,
    "descriptor":"test_kylin_cube_with_slr_desc",
    "cost":50,
-   "status":"DISABLED",
+   "status":"ACTIVE",
    "segments":[  
       {  
          "name":"19700101000000_20140531160000",
