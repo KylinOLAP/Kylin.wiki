@@ -8,6 +8,7 @@
    * List cubes
    * Rebuild cube
    * Disable cube
+   * Purge cube
    * Enable cube
 * JOB
    * Resume job
@@ -1293,6 +1294,15 @@ Status: 200OK
    "progress":0.0
 }
 ```
+
+
+### Disable Cube
+`PUT /cubes/{cubeName}/disable`
+#### Path variable
+* cubeName - `required` `string` Cube name.
+
+#### Response Sample
+<Similar as "Enable Cube">
 
 ### Enable Cube
 `PUT /cubes/{cubeName}/enable`
