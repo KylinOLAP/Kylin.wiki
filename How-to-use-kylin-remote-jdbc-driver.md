@@ -5,9 +5,12 @@ Build on kylin authentication restful service. Supported parameters:
 * ssl: true/false. Default be false; If true, all the services call will use https.
 
 ### Connection URL format:
+```
 jdbc:kylin://<hostname>:<port>/<kylin_project_name>
-If "ssl" = true, the <port> should be the HTTPS's listen port; 
-If <port> is not specified, will use default port: HTTP 80, HTTPS 443;
+```
+* If "ssl" = true, the <port> should be the HTTPS's listen port; 
+* If <port> is not specified, will use default port: HTTP 80, HTTPS 443;
+* The project name must be specified and ensure it exist in Kylin server;
 
 ### 1. Query with Statement
 ```
