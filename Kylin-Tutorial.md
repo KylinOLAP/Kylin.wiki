@@ -1,5 +1,5 @@
 
-** Cube Creation Tutorial: **
+**Cube Creation Tutorial:**
 
 [https://github.com/KylinOLAP/Kylin/wiki/Kylin-Cube-Creation-Tutorial](https://github.com/KylinOLAP/Kylin/wiki/Kylin-Cube-Creation-Tutorial)
 
