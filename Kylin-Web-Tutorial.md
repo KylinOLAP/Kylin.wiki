@@ -26,7 +26,7 @@ To explore more detail about the Cube
 
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/web%20tutorial/4%20form-view.png)
 
-* SQL View (Underline Hive Query to generate the cube):
+* SQL View (Hive Query to read data to generate the cube):
 
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/web%20tutorial/5%20sql-view.png)
 
@@ -45,7 +45,7 @@ Kylin's web offer a simple query tool for user to run SQL to explorer existing c
 
 > 1. Only SELECT query be supported
 
-> 2. To avoid huge network traffic from server to client, the underline scan range's threshold be set to 1,000,000 in beta.
+> 2. To avoid huge network traffic from server to client, the scan range's threshold be set to 1,000,000 in beta.
 
 > 3. SQL can't found data from cube will not redirect to Hive in beta
 
@@ -81,7 +81,7 @@ Go to "Query" menu:
    Only keep the current user's query history in current bowser, it will require cookie enabled and will lost if you clean up bowser's cache.Click "Query History" tab, you could directly resubmit any of them to execute again.
 
 ## 5. Pivot Analysis and Visualization
-There's one simple pivot and visualization analysis tool in Kylin's web for user to explorer their query result:
+There's one simple pivot and visualization analysis tool in Kylin's web for user to explore their query result:
 
 * General Information:
 
