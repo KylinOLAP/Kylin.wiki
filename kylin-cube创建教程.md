@@ -98,7 +98,7 @@
 
 ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/10%20filter.png)
 
-**Step 5. Refresh Setting步骤5. 更新设置**
+**步骤5. 更新设置**
 
 这一步骤是为创建incremental cube而设计的。
 
