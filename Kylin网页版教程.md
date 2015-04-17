@@ -102,7 +102,7 @@ Kylin的网页版提供一个简单的Pivot与可视化分析工具供用户探�
 
 * Pivot表：
 
-   将一个或多个列拖放到标(header)，结果将根据这些列的值分组：
+   将一个或多个列拖放到标头，结果将根据这些列的值分组：
 
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/web%20tutorial/14%20drag.png)
 
