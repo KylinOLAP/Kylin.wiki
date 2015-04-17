@@ -1,5 +1,5 @@
 > There are some limitations of Kylin ODBC driver with Tableau, please read carefully this instruction before you try it.
-> * Only support "managed" analysis path, Kylin engine will raise exception for un-excepted dimension or metric
+> * Only support "managed" analysis path, Kylin engine will raise exception for unexpected dimension or metric
 > * Please always select Fact Table first, then add lookup tables with correct join condition (defined join type in cube)
 > * Do not try to join between fact tables or lookup tables;
 > * You can try to use high cardinality dimensions like seller id as Tableau Filter, but the engine will only return limited seller id in Tableau's filter now.
