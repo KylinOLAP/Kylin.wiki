@@ -9,7 +9,7 @@
 
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/cube_build_job_monitor/2%20pop-up.png)
 
-3. 点击`END DATE`输入框选择这个增量cube建立的结束日期。
+3. 点击`END DATE`输入框选择建立这个增量cube的结束日期。
 
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/cube_build_job_monitor/3%20end-date.png)
 
