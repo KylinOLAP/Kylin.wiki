@@ -61,7 +61,7 @@ Kelin的网页版为用户提供了一个简单的查询工具来运行SQL以探
 
 * 新的查询：
 
-   你可以编写和运行你的查询并探索结果。One query for you experience:
+   你可以编写和运行你的查询并探索结果。这里提供一个查询供你参考：
 
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/web%20tutorial/10%20query-result.png)
 
