@@ -61,7 +61,7 @@ Go to "Query" menu:
 
 * New Query:
 
-   You can write and execute your query and explorer the result. One query for you experience:
+   You can write and execute your query and explorer the result. One query for you reference:
 
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/web%20tutorial/10%20query-result.png)
 
