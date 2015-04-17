@@ -7,7 +7,7 @@
 
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/2%20%2Bproject.png)
 
-3. 完成下列表格并点击`submit`按钮发送请求。
+3. 填写下列表单并点击`submit`按钮发送请求。
 
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/3%20new-project.png)
 
