@@ -1,5 +1,5 @@
 > Kylin ODBC驱动程序与Tableau存在一些限制，请在尝试前仔细阅读本说明书。
-> * 仅支持“managed”分析路径，Kylin引擎将对un-excepted维度或度量报错
+> * 仅支持“managed”分析路径，Kylin引擎将对意外的维度或度量报错
 > * 请始终优先选择事实表，然后使用正确的连接条件添加查找表（cube中已定义的连接类型）
 > * 请勿尝试在多个事实表或多个查找表之间进行连接；
 > * 你可以尝试使用类似Tableau过滤器中seller id这样的高基数维度，但引擎现在将只返回有限个Tableau过滤器中的seller id。
@@ -28,7 +28,7 @@ Connect Using Driver: 选择左侧面板中的“Other Database(ODBC)”和弹�
 
 ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tableau_tutorial/4%20done.jpg)
 
-### 步骤3. 使用单表或多个表
+### 步骤3. 使用单表或多表
 > 限制
 >    * 必须首先选择事实表
 >    * 请勿仅支持从查找表选择
@@ -77,7 +77,7 @@ Connect Using Driver: 选择左侧面板中的“Other Database(ODBC)”和弹�
 ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tableau_tutorial/12%20edit%20tables.jpg)
 
 ### 步骤4. 使用自定义SQL
-使用自定义SQL类似于使用单表/多个表，但你需要在`Custom SQL`标签复制你的SQL后采取同上指令。
+使用自定义SQL类似于使用单表/多表，但你需要在`Custom SQL`标签复制你的SQL后采取同上指令。
 
 ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tableau_tutorial/19%20custom.jpg)
 
@@ -91,7 +91,7 @@ Connect Using Driver: 选择左侧面板中的“Other Database(ODBC)”和弹�
 
 ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tableau_tutorial/16%20prepare-publish.png)
 
-如果你正在使用驱动器连接而不是DSN连接，你还将需要嵌入你的密码。点击左下方的`Authentication`按钮并选择`Embedded Password`。点击`Publish`然后你将看到结果。
+如果你正在使用Connect Using Driver而不是DSN连接，你还将需要嵌入你的密码。点击左下方的`Authentication`按钮并选择`Embedded Password`。点击`Publish`然后你将看到结果。
 
 ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tableau_tutorial/17%20embedded-pwd.png)
 
