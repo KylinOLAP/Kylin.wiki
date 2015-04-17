@@ -60,7 +60,7 @@
     * 从有分级结构的查找表获取维度。
           ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/8%20dim-typeC.png)
 
-    * 从有衍生维度的查找表获取维度。
+    * 从有衍生维度(derived dimensions)的查找表获取维度。
           ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/8%20dim-typeD.png)
 
 4. 用户可以在保存维度后进行编辑。
@@ -100,7 +100,7 @@
 
 **步骤5. 更新设置**
 
-这一步骤是为创建增量cube而设计的。
+这一步骤是为增量构建cube而设计的。
 
 ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/11%20refresh-setting1.png)
 
