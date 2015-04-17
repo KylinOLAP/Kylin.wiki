@@ -81,7 +81,7 @@ Connect Using Driver: 选择左侧面板中的“Other Database(ODBC)”和弹�
 
 ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tableau_tutorial/19%20custom.jpg)
 
-### Step 5. Publish to Tableau Server步骤5. 发布到Tableau服务器
+### 步骤5. 发布到Tableau服务器
 如果你已经完成使用Tableau制作一个仪表板，你可以将它发布到Tableau服务器上。
 点击顶部菜单栏的`Server`，选择`Publish Workbook...`。
 
@@ -95,7 +95,7 @@ Connect Using Driver: 选择左侧面板中的“Other Database(ODBC)”和弹�
 
 ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tableau_tutorial/17%20embedded-pwd.png)
 
-### Tips贴士
+### 小贴士
 * 在Tableau中隐藏表名
 
     * Tableau将会根据源表名分组显示列，但用户可能希望根据其他不同的安排组织列。使用Tableau中的"Group by Folder"并创建文件夹来对不同的列分组。
