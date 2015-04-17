@@ -7,7 +7,7 @@
 
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/2%20%2Bproject.png)
 
-3. 填写下列表单并点击`submit`按钮发送请求。
+3. 填写下列表单并点击`submit`按钮提交请求。
 
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/3%20new-project.png)
 
@@ -20,7 +20,7 @@
 
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/4%20%2Btable.png)
 
-2. 输入表名并点击`Sync`按钮发送请求。
+2. 输入表名并点击`Sync`按钮提交请求。
 
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/5%20hive-table.png)
 
@@ -37,41 +37,41 @@
 
 ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/7%20cube-info.png)
 
-**步骤2. Dimensions**
+**步骤2. 维度**
 
-1. 建立fact表。
+1. 建立事实表。
 
     ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/8%20dim-factable.png)
 
-2. 点击`+Dimension`按钮添加一个新的dimension。
+2. 点击`+Dimension`按钮添加一个新的维度。
 
     ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/8%20dim-%2Bdim.png)
 
-3. 可以选择不同类型的dimensions加入一个cube。我们在这里列出其中一部分供你参考。
+3. 可以选择不同类型的维度加入一个cube。我们在这里列出其中一部分供你参考。
 
-    * 从fact表获取dimensions。
+    * 从事实表获取维度。
           ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/8%20dim-typeA.png)
 
-    * 从look up表获取dimensions。
+    * 从查找表获取维度。
           ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/8%20dim-typeB-1.png)
 
           ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/8%20dim-typeB-2.png)     
    
-    * 从有分级结构的look up表获取dimensions。
+    * 从有分级结构的查找表获取维度。
           ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/8%20dim-typeC.png)
 
-    * 从有衍生dimensions的look up表获取dimensions。
+    * 从有衍生维度的查找表获取维度。
           ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/8%20dim-typeD.png)
 
-4. 用户可以在保存dimension后进行编辑。
+4. 用户可以在保存维度后进行编辑。
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/8%20dim-edit.png)
 
-**步骤3. Measures**
+**步骤3. 度量**
 
-1. 点击`+Measure`按钮添加一个新的measure。
+1. 点击`+Measure`按钮添加一个新的度量。
    ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/9%20meas-%2Bmeas.png)
 
-2. 根据它的表达式共有5种不同类型的measure：`SUM`、`MAX`、`MIN`、`COUNT`和`COUNT_DISTINCT`。请谨慎选择返回类型，它与`COUNT(DISTINCT)`的误差率相关。
+2. 根据它的表达式共有5种不同类型的度量：`SUM`、`MAX`、`MIN`、`COUNT`和`COUNT_DISTINCT`。请谨慎选择返回类型，它与`COUNT(DISTINCT)`的误差率相关。
    * SUM
 
      ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/9%20meas-sum.png)
@@ -100,7 +100,7 @@
 
 **步骤5. 更新设置**
 
-这一步骤是为创建incremental cube而设计的。
+这一步骤是为创建增量cube而设计的。
 
 ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/tutorial/11%20refresh-setting1.png)
 
