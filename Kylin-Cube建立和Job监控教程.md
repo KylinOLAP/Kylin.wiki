@@ -36,8 +36,7 @@ job详细信息为跟踪一个job提供了它的每一步记录。你可以将�
 
 ![](https://github.com/KylinOLAP/kylinolap.github.io/blob/master/docs/cube_build_job_monitor/8%20hover-step.png)
 
-点击每个步骤显示的图标按钮查看详
-情：`Parameters`、`Log`、`MRJob`、`EagleMonitoring`。
+点击每个步骤显示的图标按钮查看详情：`Parameters`、`Log`、`MRJob`、`EagleMonitoring`。
 
 * Parameters
 
